@@ -1,0 +1,187 @@
+
+body {
+  background-image: url('scope.jpg');
+  background-size: cover;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.login-container {
+  background-color: #ADD8E6;
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 20px;
+  border-radius: 8px;
+  color: #333;
+  text-align: center;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input[type="text"],
+select {
+  padding: 5px;
+  margin-bottom: 20px;
+  border: 2px solid #000;
+  border-radius: 4px;
+}
+.navbar {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; 
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 100;
+  font-family: 'Roboto', sans-serif; 
+  background-color: #0096FF;
+  color: white;
+
+}
+
+.navbar button {
+  margin: 5px 0; 
+  padding: 15px;
+  border: none;
+  color: white;
+  text-align: left;
+  text-decoration: none;
+  display: block;
+  background-color: #0097FF;
+  width: 100%; 
+}
+
+.navbar button:hover {
+  background-color: #007ACC;
+}
+
+
+input[type="password"],
+select {
+  padding: 5px;
+  margin-bottom: 20px;
+  border: 2px solid #000;
+  border-radius: 4px;
+}
+
+.submit {
+  padding: 10px 5px;
+  background-color: #00f;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+    margin-top: 5px;
+}
+
+.reset {
+  padding: 10px 5px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+    margin-top: 5px;
+}
+
+.container {
+        background-color: #ADD8E6;
+        max-width: 400px;
+        margin: 100px auto;
+        display: center;
+        padding: 20px;
+        border-radius: 8px;
+        color: #333;
+        text-align: center;
+}
+table {
+    width: "50%";
+    margin: 0 auto;
+  }
+
+  table th {
+    background-color: #0074d9; 
+  color: white;
+  padding: 8px;
+  }
+
+  table td {
+    background-color:D2E3C8;
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center; 
+  }
+
+h1 {
+    color: #333;
+}
+
+body {
+    background-image: url('stethoscope.jpg');
+    color: #2c3e50
+}
+
+.phone-number {
+    text-align: center;
+    font-size: 1.2em;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.7);
+    color: #2c3e50;
+}
+
+.login-container {
+    background-color: rgba(255, 255, 255, 0.8); 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out; 
+}
+
+.login-container:hover {
+    transform: scale(1.05);
+}
+
+input[type="text"], input[type="submit"], select {
+    border: 2px solid #2c3e50;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus, input[type="submit"]:hover, select:focus {
+    border-color: #3498db; 
+}
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.5em;
+}
+
+body, input, label, select {
+    font-family: 'Open Sans', sans-serif; 
+}
+
+input[type="text"], select {
+    background-color: #f3f3f3;
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 6px rgba(52, 152, 219, 0.5);
+}
